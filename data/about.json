@@ -1,0 +1,64 @@
+{
+  "title": "About Me",
+  "paragraphs": [
+    "你好，我是 Lilima，一名深耕于 B 端产品的 UX 设计师。",
+    "目前就职于字节跳动火山引擎，专注于 B 端产品体验设计。喜欢用设计解决复杂问题，相信好的体验能让技术产品更有温度。"
+  ],
+  "details": [
+    {
+      "label": "教育经历",
+      "content": "湖南大学（硕士）工业设计工程"
+    },
+    {
+      "label": "成绩亮点",
+      "content": "绩效：2021-2024 连续 4 年全年 E<br>公司：最具字节范奖<br>团队：Spot Bonus (多次)、火山组织热爱奖 (23年)、WOW Design 5 金奖"
+    },
+    {
+      "label": "项目经历",
+      "isTimeline": true,
+      "content": [
+        {
+          "name": "火山方舟设计师",
+          "duration": "24 年 5 月至今",
+          "desc": "Viking 知识库系列产品、火山方舟（1.5年）",
+          "isCurrent": true
+        },
+        {
+          "name": "PromptPilot",
+          "duration": "24 年 9 月- 25 年 3 月",
+          "desc": "负责产品设计与体验优化（5个月）",
+          "isCurrent": false
+        },
+        {
+          "name": "Starling",
+          "duration": "19 年 7 月- 24 年 5 月",
+          "desc": "核心体验设计师（4年+）",
+          "isCurrent": false
+        }
+      ]
+    },
+    {
+      "label": "英语水平",
+      "content": "研究生时雅思 6.5，工作后较少使用，但出国旅游英语交流顺畅"
+    }
+  ],
+  "tags": [
+    "UX Design",
+    "B 端产品",
+    "SaaS",
+    "AI Agent"
+  ],
+  "media": [
+    {
+      "type": "image",
+      "url": "./media/飞书文档 - 图片 (4).jpeg",
+      "alt": "工作环境或生活照"
+    },
+    {
+      "type": "video",
+      "url": "./media/137_1705669931.mp4",
+      "poster": "",
+      "alt": "生活视频片段"
+    }
+  ]
+}

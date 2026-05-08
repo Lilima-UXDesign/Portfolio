@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Lilima - UX Designer specializing in B-end SaaS and AI product experience design.">
+    <meta name="keywords" content="UX Designer, Product Designer, B-end SaaS, AI Agent, Lilima">
+    <meta property="og:title" content="Lilima · UX Designer">
+    <meta property="og:description" content="Lilima - UX Designer specializing in B-end SaaS and AI product experience design.">
+    <meta property="og:type" content="website">
+    <title>Lilima · UX Designer</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="#/" aria-label="Lilima Home">Lilima</a>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#/work" class="nav-link">Work</a></li>
+                    <li><a href="#/about" class="nav-link">About</a></li>
+                    <li><a href="#/contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-label="Hero Section">
+        <div class="hero-bg parallax" data-speed="0.5"></div>
+        
+        <!-- Starfield Background -->
+        <div class="starfield" id="starfield"></div>
+        
+        <!-- Mouse Glow Orb -->
+        <div class="glow-orb" id="glowOrb"></div>
+
+        <div class="hero-content wow fadeInUp">
+            <div class="hero-title-wrap" id="titleWrap" title="点击切换">
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="title-prefix">Hi, I'm </span><span class="title-role" id="titleRole">Lilima</span>
+                </h1>
+                <h1 class="hero-title hero-title-glow" id="heroTitleGlow">
+                    <span class="title-prefix">Hi, I'm </span><span class="title-role">Lilima</span>
+                </h1>
+                <span class="role-indicator"></span>
+            </div>
+            <p class="hero-tagline">专注于 B 端产品体验设计</p>
+        </div>
+        <div class="scroll-indicator wow fadeIn" data-wow-delay="1s">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="work" aria-labelledby="work-title">
+        <div class="section-header wow fadeInUp">
+            <h2 id="work-title">My Works</h2>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1: OpenViking Cloud -->
+            <article class="project-card wow fadeInUp" data-wow-delay="0.2s">
+                <a href="#/project/openviking-cloud" class="project-link" aria-label="View OpenViking Cloud Project">
+                    <div class="project-thumbnail ov-thumbnail">
+                        <div class="project-overlay"></div>
+                        <div class="project-visual">
+                            <img src="./OpenViking Cloud/landing page-default.png" alt="OpenViking Cloud Interface" class="project-cover" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">B 端 SaaS · AI</span>
+                        <h3 class="project-title">OpenViking Cloud</h3>
+                        <p class="project-desc">企业级 AI 记忆平台</p>
+                        <span class="project-year">2026.04</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Project 2: MineContext -->
+            <article class="project-card wow fadeInUp" data-wow-delay="0.4s">
+                <a href="#/project/minecontext" class="project-link" aria-label="View MineContext Project">
+                    <div class="project-thumbnail">
+                        <div class="project-overlay"></div>
+                        <div class="project-visual">
+                            <img src="./MineContext/MineContext_Cover.png" alt="MineContext Interface" class="project-cover" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">AI 工具 · 效率</span>
+                        <h3 class="project-title">MineContext</h3>
+                        <p class="project-desc">个人 AI 上下文管理工具，让 AI 更懂你</p>
+                        <span class="project-year">2026</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Project 3: Team Growing -->
+            <article class="project-card wow fadeInUp" data-wow-delay="0.6s">
+                <a href="#/project/team" class="project-link" aria-label="View Team Work Project">
+                    <div class="project-thumbnail">
+                        <div class="project-visual">
+                            <img src="./Team/WOW 6th/Cover.gif" alt="For Design team growing together" class="project-cover" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Team Work</span>
+                        <h3 class="project-title">For Design team growing together</h3>
+                        <p class="project-desc">组织建设与横向工作：WOW 6th、AI YOU、Design Snack、V-see</p>
+                        <span class="project-year">2023 - 2024</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-container">
+            <div class="about-content wow fadeInLeft" id="about-content-mount">
+                <!-- 内容将由 js/main.js 从 data/about.json 动态加载 -->
+                <h2 id="about-title">About Me</h2>
+                <p class="about-text">Loading content...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container wow fadeInUp">
+            <h2>联系我</h2>
+            <p class="contact-text">有项目想法或合作意向，欢迎联系我～</p>
+            <div class="contact-links">
+                <a href="mailto:llmmanni@163.com" class="contact-link">
+                    <span class="link-icon">📧</span>
+                    <span>llmmanni@163.com</span>
+                </a>
+                <a href="tel:18328511427" class="contact-link">
+                    <span class="link-icon">📱</span>
+                    <span>18328511427</span>
+                </a>
+                <div class="contact-link wechat-link" onclick="toggleWechat()">
+                    <span class="link-icon">🎨</span>
+                    <span>微信</span>
+                    <div class="wechat-qrcode" id="wechat-qrcode">
+                        <img src="./images/Wechat.png" alt="微信二维码">
+                        <p>扫码添加微信</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Lilima. Made with 🌶️ in Beijing</p>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-label="Project Details">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProject()" aria-label="Close Modal">×</button>
+            <div id="modal-body">
+                <!-- Project content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="./js/main.js"></script>
+</body>
+</html>
